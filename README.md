@@ -1,71 +1,35 @@
 ## Hi there 👋
 
-I’m a **Senior Data Scientist** at **Electronic Arts (EA)**, based in Hyderabad, India. With over **12 years of experience** in the data science landscape , I have navigated complex challenges across diverse industries including **Banking**, **CRM Intelligence**, **Entertainment**, and **Gaming**.
+I’m a **Senior Data Scientist** at **Electronic Arts (EA)**, India, where I have been driving data-driven innovation since 2020. 
+
+With over **12 years of core data science experience**, I have built scalable AI solutions across diverse industries including **Gaming, Banking (DBS), CRM Intelligence, and Entertainment.**
+
+### 🤖 Generative AI & LLM Stack
+Currently focused on architecting production-grade GenAI systems and RAG pipelines:
+* **LLM Orchestration**: LangChain, LlamaIndex, AutoGen.
+* **Models & Frameworks**: Hugging Face (Transformers), OpenAI API, Llama 3, Mistral.
+* **Vector Databases**: Pinecone, ChromaDB, FAISS (for high-scale semantic retrieval).
+* **Optimization**: Fine-tuning with PEFT/LoRA, Prompt Engineering, and Model Quantization.
 
 ### 🛠️ Core Tech Stack
-
-On a day-to-day basis, I leverage a robust toolkit to build scalable models:
-
-* 
-**Programming**: Python, R Programming, SQL, and Shell Scripting.
-
-
-* 
-**Frameworks & Libraries**: PyTorch, TensorFlow, Sci-kit Learn, and Apache Spark.
-
-
-* 
-**Databases**: Hive, Qubole, MySQL, and MS SQL Server.
-
-
+On a day-to-day basis, I leverage a robust toolkit to build and deploy models:
+* **Programming**: Python, R Programming, SQL, and Shell Scripting.
+* **Deep Learning**: PyTorch, TensorFlow, Keras (ANN, CNN, RNN).
+* **Big Data & Ops**: Apache Spark (PySpark), Hive, AWS Sagemaker.
+* **Statistics**: Multivariate Regression, ANOVA, Hypothesis Testing, and Time-Series Forecasting.
 
 ### 🎯 Focus Areas
-
-My expertise lies at the intersection of advanced mathematics and cutting-edge AI:
-
-* 
-**NLP & Computational Linguistics**: Specialized in rumor detection, Named Entity Recognition (NER), and semantic similarity.
-
-
-* 
-**Deep Learning**: Experienced in implementing CNN, RNN, and ANN architectures for image segmentation and OCR.
-
-
-* 
-**Recommendation Engines**: Developed collaborative filtering engines for both retail and social/dating platforms.
-
-
-* 
-**Statistical Analysis & Time Series**: Applying ANOVA, hypothesis testing, and ARIMA/Holt-Winters models for financial forecasting.
-
-
+* **NLP & Semantic Search**: Building rumor detection models and transformer-based similarity engines.
+* **Computer Vision**: Image segmentation and OCR architectures.
+* **Recommendation Systems**: Hybrid engines for retail and social platforms using Collaborative Filtering.
 
 ### 🎓 Beyond the Code
-
-* 
-**Academic Roots**: I hold a **Master of Science in Statistics** from the University of Calcutta.
-
-
-* 
-**Mentorship**: I serve as a **Part-Time Data Science Faculty** at the Great Lakes Institute of Management, training the next generation of analysts.
-
-
+* **Academic Background**: Master of Science in Statistics from the University of Calcutta.
+* **Mentorship**: I serve as a **Part-Time Data Science Faculty** at the Great Lakes Institute of Management, training the next generation of AI professionals.
 
 ---
 
 ### 📫 How to reach me:
-
-* 
-**Email**: dipanshuhaldar@gmail.com 
-
-
-* 
-**LinkedIn**: [linkedin.com/in/dipanshu-haldar-5639885b](https://www.google.com/search?q=https://linkedin.com/in/dipanshu-haldar-5639885b) 
-
-
-* 
-**Location**: Hyderabad, India 
-
-
-
-Would you like me to add a "Top Projects" section highlighting specific successes from your work at DBS or Datametica?
+* **Email**: [dipanshuhaldar@gmail.com](mailto:dipanshuhaldar@gmail.com)
+* **LinkedIn**: [linkedin.com/in/dipanshu-haldar-5639885b](https://linkedin.com/in/dipanshu-haldar-5639885b)
+* **Location**: Hyderabad, India
